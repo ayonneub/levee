@@ -1,0 +1,8 @@
+# Large model files are stored with Git LFS (GitHub rejects files over 100 MB).
+*.tflite filter=lfs diff=lfs merge=lfs -text
+*.pte    filter=lfs diff=lfs merge=lfs -text
+*.pth    filter=lfs diff=lfs merge=lfs -text
+
+# Keep shell scripts with Unix line endings, batch files with Windows ones.
+gradlew     text eol=lf
+*.bat       text eol=crlf
